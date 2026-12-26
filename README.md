@@ -11,7 +11,7 @@ Source code is private. This repo only hosts release artifacts.
 
 ## Requirements
 
-macOS 14 (Sonoma) or later, Apple Silicon (M1 or newer).
+Requires the latest macOS (currently macOS 27) on Apple silicon.
 
 ## Authenticity
 
